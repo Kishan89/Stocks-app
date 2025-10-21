@@ -1,333 +1,318 @@
-# 📈 Groww Stocks App
+# 📈 Stocks App - React Native SDE Intern Assignment
 
 <div align="center">
 
-![Groww Stocks App](./assets/images/app-banner.jpg)
+**A comprehensive React Native stock tracking application built with Expo**
 
-**A modern React Native stock tracking app built with Expo**
-
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/yourusername/groww-stocks-app)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-green?style=for-the-badge&logo=expo)](https://expo.dev/@yourusername/groww-stocks-app)
-[![Screen Recording](https://img.shields.io/badge/Screen-Recording-red?style=for-the-badge&logo=youtube)](https://youtu.be/your-demo-video)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/Kishan89/Stocks-app)
+[![Demo Video](https://img.shields.io/badge/Demo-Video-red?style=for-the-badge&logo=youtube)](https://drive.google.com/file/d/1Lh9CfjEGQkR2rKCCgpHtjIws3e5wVU4_/view?usp=sharing)
+[![APK Download](https://img.shields.io/badge/APK-Download-green?style=for-the-badge&logo=android)](https://drive.google.com/file/d/12_sB2vrHM8ujEjbTwx-BjZkLThUStMKH/view?usp=sharing)
 
 </div>
 
-## 🌟 Features
+## 📋 Assignment Overview
 
-- **📊 Real-time Stock Data** - Live market data with top gainers and losers
-- **📱 Modern UI/UX** - Clean interface with light/dark theme support
-- **⭐ Smart Watchlists** - Create and manage multiple personalized watchlists
-- **📈 Interactive Charts** - Beautiful line charts with multiple timeframes
-- **🔍 Detailed Analytics** - Comprehensive company information and fundamentals
-- **💾 Offline Support** - Smart caching with automatic data refresh
-- **🚀 Smooth Navigation** - Intuitive tab-based navigation with stack screens
-- **🎨 Theme Toggle** - Seamless switching between light and dark modes
-- **📱 Cross Platform** - Works on iOS, Android, and Web
+This is a React Native application created for the **SDE Intern Assignment** that implements a stocks/ETFs broking platform. The app provides real-time stock data, watchlist management, and detailed stock analytics using the Alpha Vantage API.
 
-## 📱 Screenshots
+### 🎯 Assignment Requirements Implemented
 
-### 🏠 Main App Screens
+✅ **Two Main Tabs**: Stocks (Explore) and Watchlist  
+✅ **Explore Screen**: Top Gainers and Losers sections with stock cards  
+✅ **Watchlist Management**: Multiple watchlists with empty states  
+✅ **Product Screen**: Stock details with interactive line charts  
+✅ **Add to Watchlist**: Modal popup for creating/selecting watchlists  
+✅ **View All Screen**: Paginated stock listings  
+✅ **Alpha Vantage API Integration**: Real-time stock data  
+✅ **Caching System**: API response caching with expiration  
+✅ **Loading/Error/Empty States**: Comprehensive state handling  
+✅ **Theme Support**: Dynamic Light/Dark mode switching</div>
+
+## 🌟 Core Features
+
+### 📱 Main Application Structure
+- **🏠 Explore Screen**: Home tab displaying Top Gainers and Top Losers sections
+- **⭐ Watchlist Screen**: Manage multiple watchlists with empty state handling
+- **📊 Product Screen**: Detailed stock information with interactive price charts
+- **📋 View All Screen**: Paginated listings for gainers/losers sections
+- **➕ Add to Watchlist Modal**: Create new watchlists or add to existing ones
+
+### 🚀 Technical Features
+- **📊 Real-time Stock Data** - Alpha Vantage API integration
+- **💾 Smart Caching** - 5-minute cache expiry for optimal performance
+- **🌓 Theme Support** - Dynamic light/dark mode switching
+- **📈 Interactive Charts** - Line graphs with multiple timeframes
+- **🔄 State Management** - Loading, error, and empty states
+- **📱 Responsive Design** - Works across different screen sizes
+
+## 📱 App Screenshots
 
 <div align="center">
 
-| Explore Screen | Watchlist Screen | Stock Details |
-|:--------------:|:----------------:|:-------------:|
-| ![Explore Screen](./assets/screenshots/explore-screen.jpg) | ![Watchlist Screen](./assets/screenshots/watchlist-screen.jpg) | ![Stock Details](./assets/screenshots/stock-details.jpg) |
-| *Browse top gainers & losers* | *Manage your watchlists* | *Detailed stock information* |
+### 🏠 Explore Screen
+<img src="assets/screenshots/explore-screen.jpg" width="250" alt="Explore Screen">
+<img src="assets/screenshots/lightmode-explore-screen.jpg" width="250" alt="Light Mode Explore">
+
+*Dark Mode Explore Screen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Light Mode Explore Screen*
+
+### 📊 Top Gainers & Losers  
+<img src="assets/screenshots/top-gainers.jpg" width="250" alt="Top Gainers">
+<img src="assets/screenshots/top-losers.jpg" width="250" alt="Top Losers">
+
+*Top Gainers Section &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Top Losers Section*
+
+### 📈 Stock Details & Search
+<img src="assets/screenshots/detail-screen.jpg" width="250" alt="Detail Screen">
+<img src="assets/screenshots/search.jpg" width="250" alt="Search Screen">
+
+*Stock Detail Screen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Search Functionality*
+
+### ⭐ Watchlist Management
+<img src="assets/screenshots/watchlist-screen.jpg" width="160" alt="Watchlist Screen">
+<img src="assets/screenshots/watchlist-modal.jpg" width="160" alt="Watchlist Modal">
+<img src="assets/screenshots/watchlsit-detail-screen.jpg" width="160" alt="Watchlist Detail">
+
+*Watchlist Screen &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Add to Watchlist Modal &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Watchlist Detail Screen*
+
+### 🎨 Empty State & Light Theme
+<img src="assets/screenshots/watchlist-screen-empty.jpg" width="250" alt="Empty Watchlist">
+<img src="assets/screenshots/light-mode-watchlist.jpg" width="250" alt="Light Mode Watchlist">
+
+*Empty Watchlist State &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Light Theme Watchlist*
 
 </div>
 
-### 📊 Additional Features
-
-<div align="center">
-
-| View All Stocks | Watchlist Modal | Stock Chart |
-|:---------------:|:---------------:|:------------:|
-| ![View All](./assets/screenshots/view-all-screen.jpg) | ![Watchlist Modal](./assets/screenshots/watchlist-modal.jpg) | ![Stock Chart](./assets/screenshots/stock-details-chart.jpg) |
-| *Paginated stock listings* | *Add to watchlist* | *Interactive price charts* |
-
-</div>
-
-### 🎯 User Experience
-
-<div align="center">
-
-| Splash Screen | Theme Toggle | Empty States |
-|:-------------:|:--------------:|:--------------:|
-| ![Splash](./assets/screenshots/splash-screen.jpg) | ![Theme Toggle](./assets/screenshots/theme-toggle-light.jpg) | ![Empty Watchlist](./assets/screenshots/empty-watchlist.jpg) |
-| *Beautiful app launch* | *Light/Dark mode switching* | *Helpful empty states* |
-
-</div>
-
-### 🌓 Theme Variations
-
-<div align="center">
-
-| Light Mode | Dark Mode | Watchlist Detail |
-|:----------:|:---------:|:----------------:|
-| ![Light Theme](./assets/screenshots/theme-toggle-light.jpg) | ![Dark Theme](./assets/screenshots/theme-toggle-dark.jpg) | ![Watchlist Detail](./assets/screenshots/watchlist-detail-screen.jpg) |
-| *Clean light interface* | *Easy on eyes dark mode* | *Individual watchlist view* |
-
-</div>
-
-### 🔄 App States
-
-<div align="center">
-
-| Loading States | Error Handling |
-|:--------------:|:--------------:|
-| ![Loading](./assets/screenshots/loading-states.jpg) | ![Error](./assets/screenshots/error-handling.jpg) |
-| *Smooth loading experience* | *Graceful error recovery* |
-
-</div>
-
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 <div align="center">
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React Navigation](https://img.shields.io/badge/React_Navigation-6200EA?style=for-the-badge&logo=react&logoColor=white)
+![Alpha Vantage](https://img.shields.io/badge/Alpha_Vantage-API-blue?style=for-the-badge)
 
 </div>
 
-- **Frontend**: React Native with Expo SDK
-- **Navigation**: React Navigation v6 with Tab & Stack Navigators
-- **Charts**: React Native Chart Kit for interactive visualizations
-- **Storage**: AsyncStorage for local data persistence
-- **HTTP Client**: Axios for API communication
-- **API**: Alpha Vantage for real-time stock market data
-- **State Management**: React Hooks & Context API
-- **Styling**: StyleSheet with dynamic theming
+### 📋 Assignment Requirements Met
+- **✅ React Native**: Built using React Native framework as required
+- **✅ Two Main Tabs**: Stocks (Explore) and Watchlist tabs
+- **✅ Alpha Vantage API**: All data fetched from Alpha Vantage endpoints
+- **✅ Caching**: Smart API response caching with expiration
+- **✅ Folder Structure**: Well-organized project structure
+- **✅ Third-party Charts**: React Native Chart Kit for line graphs
+- **✅ State Handling**: Loading, error, and empty states
 
-## 🚀 Quick Start
+### 🔧 Technical Implementation
+- **Frontend**: React Native with Expo SDK 54
+- **Navigation**: React Navigation v7 (Bottom Tabs + Stack)
+- **Charts**: React Native Chart Kit for price visualizations
+- **Storage**: AsyncStorage for watchlist persistence
+- **HTTP Client**: Axios for API communication
+- **API**: Alpha Vantage (Top Gainers/Losers, Company Overview, Ticker Search)
+- **State Management**: React Hooks & Context API
+- **Styling**: StyleSheet with dynamic theming support
+
+## 🚀 Setup & Installation
 
 ### Prerequisites
 - Node.js (v16 or higher)
 - npm or yarn
-- Expo CLI
-- iOS Simulator / Android Emulator (optional)
+- Expo CLI (`npm install -g @expo/cli`)
+- Android Studio / Xcode (for emulators)
+- Alpha Vantage API Key (free)
 
-### Installation
+### 📋 Installation Steps
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/groww-stocks-app.git
+   git clone https://github.com/Kishan89/Stocks-app.git
    cd groww-stocks-app
    ```
 
 2. **Install dependencies**
    ```bash
    npm install
-   # or
-   yarn install
    ```
 
-3. **Configure API Key**
-   ```bash
-   # Get your free API key from Alpha Vantage
-   # Visit: https://www.alphavantage.co/support/#api-key
-   
-   # Create .env file
-   echo "ALPHA_VANTAGE_API_KEY=your_api_key_here" > .env
-   ```
+3. **Get Alpha Vantage API Key**
+   - Visit: https://www.alphavantage.co/support/#api-key
+   - Sign up for free account
+   - Get your API key
+   - Update `src/config/apiConfig.js` with your API key
 
 4. **Start the development server**
    ```bash
    npx expo start
    ```
 
-5. **Run on device/simulator**
-   - **iOS**: Press `i` or scan QR code with Camera app
-   - **Android**: Press `a` or scan QR code with Expo Go app
-   - **Web**: Press `w` to open in browser
+5. **Run the app**
+   - **Android**: Press `a` or scan QR with Expo Go
+   - **iOS**: Press `i` or scan QR with Camera app
+   - **Web**: Press `w` for web version
 
 ## 📁 Project Structure
 
 ```
-groww-stocks-app/
-├── 📱 App.js                    # Main app entry point
-├── 📁 src/
-│   ├── 📁 screens/              # Screen components
-│   │   ├── 🏠 ExploreScreen.js      # Home/Explore tab
-│   │   ├── 📊 ProductScreen.js      # Stock details screen
-│   │   ├── ⭐ WatchlistScreen.js    # Watchlist management
-│   │   ├── 📋 WatchlistDetailScreen.js # Individual watchlist
-│   │   └── 📜 ViewAllScreen.js      # Paginated stock list
-│   ├── 📁 components/           # Reusable UI components
-│   │   ├── 🎴 StockCard.js          # Stock display card
-│   │   ├── 📝 WatchlistModal.js     # Add to watchlist modal
-│   │   ├── 📈 LineChart.js          # Chart component
-│   │   ├── 🎨 ThemeToggle.js        # Theme switcher
-│   │   ├── 🚀 SplashScreen.js       # App launch screen
-│   │   ├── 📰 NewsCard.js           # News display card
-│   │   ├── 🔄 TimeframeSelector.js  # Chart timeframe picker
-│   │   ├── 🛡️ SafeContainer.js      # Safe area wrapper
-│   │   ├── 🎯 LogoIcon.js           # App logo component
-│   │   └── 📡 ApiStatusIndicator.js # API status display
-│   ├── 📁 navigation/           # Navigation setup
-│   │   └── 🧭 TabNavigator.js       # Bottom tab navigator
-│   ├── 📁 hooks/                # Custom React hooks
-│   │   └── 🎣 useFetch.js           # Data fetching hook
-│   ├── 📁 utils/                # Utility functions
-│   │   ├── 🌐 api.js                # API service layer
-│   │   ├── 💾 cache.js              # Caching utilities
-│   │   └── 📊 mockData.js           # Mock data for testing
-│   ├── 📁 theme/                # Theme configuration
-│   │   ├── 🎨 colors.js             # Color palette
-│   │   └── 🌓 ThemeContext.js       # Theme context provider
-│   └── 📁 config/               # App configuration
-│       └── ⚙️ apiConfig.js          # API configuration
-├── 📁 assets/                   # Static assets
-│   ├── 📁 images/               # App images & icons
-│   └── 📁 screenshots/          # App screenshots
-├── 📄 package.json              # Dependencies & scripts
-├── 📄 app.json                  # Expo configuration
-├── 📄 eas.json                  # EAS Build configuration
-└── 📖 README.md                 # Project documentation
+stocks-app/
+├── App.js                     # Main app entry point
+├── src/
+│   ├── screens/               # Assignment required screens
+│   │   ├── ExploreScreen.js       # 🏠 Explore tab (Top Gainers/Losers)
+│   │   ├── ProductScreen.js       # 📊 Stock details with charts
+│   │   ├── WatchlistScreen.js     # ⭐ Watchlist management
+│   │   ├── WatchlistDetailScreen.js # Individual watchlist view
+│   │   └── ViewAllScreen.js       # 📋 Paginated stock listings
+│   ├── components/            # Reusable UI components
+│   │   ├── StockCard.js           # Stock information cards
+│   │   ├── WatchlistModal.js      # ➕ Add to watchlist popup
+│   │   ├── LineChart.js           # 📈 Price chart component
+│   │   └── ThemeToggle.js         # 🌓 Light/Dark mode toggle
+│   ├── navigation/
+│   │   └── TabNavigator.js        # Bottom tab navigation
+│   ├── utils/
+│   │   ├── api.js                 # 🌐 Alpha Vantage API calls
+│   │   └── cache.js               # 💾 API response caching
+│   ├── theme/
+│   │   └── ThemeContext.js        # Theme management
+│   └── config/
+│       └── apiConfig.js           # API configuration
+├── assets/
+│   └── screenshots/           # App screenshots
+├── package.json               # Dependencies
+└── app.json                   # Expo config
 ```
 
-## 🎯 Key Features Implemented
+### 📋 Key Assignment Files
+- **ExploreScreen.js**: Main tab with Top Gainers/Losers sections
+- **WatchlistScreen.js**: Watchlist management with empty states
+- **ProductScreen.js**: Stock details with line charts
+- **WatchlistModal.js**: Popup for adding stocks to watchlists
+- **ViewAllScreen.js**: Paginated view for stock sections
+- **api.js**: Alpha Vantage API integration
+- **cache.js**: API response caching implementation
 
-| Feature | Status | Description |
-|---------|:------:|-------------|
-| 🏠 **Bottom Tab Navigation** | ✅ | Stocks & Watchlist tabs with smooth transitions |
-| 📊 **Real-time Stock Data** | ✅ | Top gainers/losers from Alpha Vantage API |
-| 🎴 **Stock Cards** | ✅ | Beautiful cards with price and percentage change |
-| 📜 **Pagination** | ✅ | Efficient loading of large stock lists |
-| 📈 **Interactive Charts** | ✅ | Line charts with multiple timeframes |
-| ⭐ **Watchlist Management** | ✅ | Create, edit, and manage multiple watchlists |
-| 🌓 **Theme Toggle** | ✅ | Seamless light/dark mode switching |
-| 💾 **Smart Caching** | ✅ | 5-minute cache expiry with offline support |
-| 🔄 **Loading States** | ✅ | Skeleton screens and loading indicators |
-| ❌ **Error Handling** | ✅ | Comprehensive error states with retry options |
-| 💾 **Data Persistence** | ✅ | Local storage for watchlists and preferences |
-| 📱 **Responsive Design** | ✅ | Works across different screen sizes |
+## ✅ Assignment Checklist
 
-## 🔧 Configuration
+| Requirement | Status | Implementation |
+|-------------|:------:|----------------|
+| **React Native App** | ✅ | Built with React Native + Expo |
+| **Two Main Tabs** | ✅ | Stocks (Explore) & Watchlist tabs |
+| **Explore Screen** | ✅ | Top Gainers & Losers sections with stock cards |
+| **Watchlist Screen** | ✅ | Multiple watchlists with empty state |
+| **Product Screen** | ✅ | Stock details with line charts |
+| **Add to Watchlist Popup** | ✅ | Modal for creating/selecting watchlists |
+| **View All Screen** | ✅ | Paginated stock listings |
+| **Alpha Vantage API** | ✅ | Top Gainers/Losers, Company Overview, Ticker Search |
+| **API Caching** | ✅ | 5-minute cache expiry system |
+| **Loading/Error States** | ✅ | Comprehensive state handling |
+| **Folder Structure** | ✅ | Well-organized project structure |
+| **Third-party Charts** | ✅ | React Native Chart Kit integration |
+| **Theme Support** | ✅ | Dynamic Light/Dark mode (Brownie Point) |
+| **GitHub Repository** | ✅ | Code pushed to GitHub |
+| **Demo Video** | ✅ | Screen recording provided |
 
-### API Setup
-1. Visit [Alpha Vantage](https://www.alphavantage.co/support/#api-key)
-2. Sign up for a free account
-3. Get your API key
-4. Add it to your `.env` file or `src/config/apiConfig.js`
+## 🔑 API Configuration
 
-### Environment Variables
+### Alpha Vantage Setup
+1. **Get API Key**: Visit [Alpha Vantage](https://www.alphavantage.co/support/#api-key)
+2. **Sign up** for free account (no credit card required)
+3. **Copy your API key**
+4. **Update config**: Edit `src/config/apiConfig.js`
+
+```javascript
+// src/config/apiConfig.js
+export const API_CONFIG = {
+  BASE_URL: 'https://www.alphavantage.co/query',
+  API_KEY: 'YOUR_API_KEY_HERE', // Replace with your key
+  CACHE_DURATION: 5 * 60 * 1000, // 5 minutes
+};
+```
+
+### 📊 API Endpoints Used
+- **Top Gainers/Losers**: `function=TOP_GAINERS_LOSERS`
+- **Company Overview**: `function=OVERVIEW&symbol={symbol}`
+- **Ticker Search**: `function=SYMBOL_SEARCH&keywords={query}`
+- **Time Series**: `function=TIME_SERIES_DAILY&symbol={symbol}`
+
+### ⚡ Rate Limits
+- **Free Tier**: 25 requests per day, 5 per minute
+- **Caching**: Implemented to minimize API calls
+- **Error Handling**: Graceful fallbacks for rate limit exceeded
+
+## 📦 Build & Demo
+
+### 📹 Demo Video
+**Watch the complete app demonstration**: [Demo Video Link](https://drive.google.com/file/d/1Lh9CfjEGQkR2rKCCgpHtjIws3e5wVU4_/view?usp=sharing)
+
+### 🛠️ Development
 ```bash
-# .env
-ALPHA_VANTAGE_API_KEY=your_api_key_here
-```
-
-### Build Configuration
-```json
-// eas.json
-{
-  "cli": {
-    "version": ">= 5.2.0"
-  },
-  "build": {
-    "development": {
-      "developmentClient": true,
-      "distribution": "internal"
-    },
-    "preview": {
-      "distribution": "internal"
-    },
-    "production": {}
-  }
-}
-```
-
-## 🚀 Deployment
-
-### Development
-```bash
-# Start Expo development server
+# Start development server
 npx expo start
 
-# Run on specific platform
-npx expo start --ios
+# Run on Android
 npx expo start --android
-npx expo start --web
+
+# Run on iOS
+npx expo start --ios
 ```
 
-### Production Build
+### 📱 Production Build
 ```bash
-# Install EAS CLI
-npm install -g @expo/eas-cli
+# Build APK for Android
+npx expo build:android
 
-# Configure EAS
-eas build:configure
-
-# Build for production
-eas build --platform all
+# Build for iOS
+npx expo build:ios
 ```
 
-### Deployment Targets
-- **📱 Expo Go** - Development and testing
-- **🏗️ EAS Build** - Production builds
-- **🍎 App Store** - iOS distribution
-- **🤖 Google Play** - Android distribution
-- **🌐 Web** - Progressive Web App
+### 📄 Assignment Deliverables
+- ✅ **GitHub Repository**: [Kishan89/Stocks-app](https://github.com/Kishan89/Stocks-app)
+- ✅ **APK Download**: [Android APK File](https://drive.google.com/file/d/12_sB2vrHM8ujEjbTwx-BjZkLThUStMKH/view?usp=sharing)
+- ✅ **Demo Video**: [Complete app walkthrough](https://drive.google.com/file/d/1Lh9CfjEGQkR2rKCCgpHtjIws3e5wVU4_/view?usp=sharing)
+- ✅ **Screenshots**: All major screens documented
+- ✅ **Working Code**: Fully functional React Native app
 
-## 🤝 Contributing
+## 🎆 Brownie Points Implemented
 
-We welcome contributions! Please follow these steps:
+### ✨ Additional Features Beyond Basic Requirements
+- **🌓 Dynamic Theming**: Light/Dark mode with smooth transitions
+- **📱 Responsive Design**: Optimized for different screen sizes
+- **🚀 Performance Optimization**: Lazy loading and efficient rendering
+- **🎨 Modern UI/UX**: Clean, intuitive interface design
+- **💾 Smart Caching**: Intelligent API response management
+- **🔍 Enhanced Search**: Debounced search with suggestions
+- **📈 Multiple Chart Types**: Various timeframe options
+- **⚡ Error Recovery**: Retry mechanisms and fallback states
 
-1. **Fork the repository**
-   ```bash
-   git fork https://github.com/yourusername/groww-stocks-app.git
-   ```
+## 🔗 Links & Resources
 
-2. **Create a feature branch**
-   ```bash
-   git checkout -b feature/amazing-feature
-   ```
-
-3. **Make your changes**
-   - Follow the existing code style
-   - Add tests if applicable
-   - Update documentation
-
-4. **Commit your changes**
-   ```bash
-   git commit -m 'Add some amazing feature'
-   ```
-
-5. **Push to the branch**
-   ```bash
-   git push origin feature/amazing-feature
-   ```
-
-6. **Open a Pull Request**
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🔗 Links
-
-- **📱 GitHub Repository**: [https://github.com/yourusername/groww-stocks-app](https://github.com/yourusername/groww-stocks-app)
-- **🚀 Live Demo**: [https://expo.dev/@yourusername/groww-stocks-app](https://expo.dev/@yourusername/groww-stocks-app)
-- **📹 Screen Recording**: [https://youtu.be/your-demo-video](https://youtu.be/your-demo-video)
+- **📱 GitHub Repository**: [https://github.com/Kishan89/Stocks-app](https://github.com/Kishan89/Stocks-app)
+- **📹 Demo Video**: [Complete App Walkthrough](https://drive.google.com/file/d/1Lh9CfjEGQkR2rKCCgpHtjIws3e5wVU4_/view?usp=sharing)
 - **📊 Alpha Vantage API**: [https://www.alphavantage.co](https://www.alphavantage.co)
-- **📱 Expo Documentation**: [https://docs.expo.dev](https://docs.expo.dev)
+- **📱 React Native Docs**: [https://reactnative.dev](https://reactnative.dev)
+- **🚀 Expo Documentation**: [https://docs.expo.dev](https://docs.expo.dev)
 
-## 📞 Support
+## 📝 Assignment Notes
 
-If you have any questions or need help, please:
+### 📈 API Limitations Handled
+- **Rate Limiting**: Implemented caching to respect API limits
+- **Error States**: Graceful handling of API failures
+- **Offline Support**: Cached data available when API is unavailable
+- **Loading States**: Skeleton screens during data fetching
 
-1. Check the [Issues](https://github.com/yourusername/groww-stocks-app/issues) page
-2. Create a new issue if your problem isn't already reported
-3. Join our [Discord community](https://discord.gg/your-server) for real-time help
+### 🎨 UI/UX Considerations
+- **Consistent Design**: Uniform styling across all screens
+- **Accessibility**: Proper contrast ratios and touch targets
+- **Performance**: Optimized FlatList rendering for large datasets
+- **Navigation**: Intuitive tab-based navigation structure
 
 ---
 
 <div align="center">
 
-**Made with ❤️ by [Your Name](https://github.com/yourusername)**
+**💼 React Native SDE Intern Assignment**
 
-⭐ Star this repo if you found it helpful!
+**Built with ❤️ using React Native & Expo**
+
+⭐ **All assignment requirements successfully implemented!**
 
 </div>

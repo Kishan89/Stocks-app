@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
@@ -16,6 +16,7 @@ const Stack = createNativeStackNavigator();
 const AppNavigator = () => {
   const { theme, isDark } = useTheme();
   const [showSplash, setShowSplash] = useState(true);
+
 
   if (showSplash) {
     return <SplashScreen onFinish={() => setShowSplash(false)} />;
